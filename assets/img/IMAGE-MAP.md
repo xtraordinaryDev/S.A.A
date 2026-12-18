@@ -3,7 +3,7 @@
 | File | Used on site |
 |------|----------------|
 | **Sovereign Athlete Advisory logo design.png** | Favicon (all pages) + nav logo (all pages) |
-| **Mike-INT.mp4** | Hero background video (homepage) |
+| **8.jpg** | Hero background image (homepage) |
 | **landscapestadium.jpg** | Parallax section below hero (“Premium representation…”) |
 | **negotiating.jpg** | Services: Representation & Negotiation |
 | **brandStartegy.jpg** | Services: Brand Strategy |
@@ -13,7 +13,6 @@
 | **footballHelmet.jpg** | Results: Athlete (Anonymized) card |
 | **NikeStadium.jpg** | Results: Outcome card |
 | **hero-video-poster.jpg** | Hero video poster (optional; add file if you want a poster frame) |
-| **mikePierce.jpeg** | Team photo (Mike Pierce) above “Built by NFL veterans. Super Bowl champions.” |
 | **KoryChapman.jpeg** | Team photo (Kory Chapman) above “Built by NFL veterans. Super Bowl champions.” |
 | **Markeeth.jpeg** | Team photo (Markeeth) above “Built by NFL veterans. Super Bowl champions.” |
 

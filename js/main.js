@@ -1,7 +1,7 @@
 document.getElementById('year')?.append(String(new Date().getFullYear()));
 
 (function(){
-  const heroVideo = document.querySelector('.hero-bg-video');
+  const heroVideo = document.querySelector('video.hero-bg-video');
   if(!heroVideo) return;
 
   // iOS/Safari autoplay is strict: keep video muted + inline and retry play.
